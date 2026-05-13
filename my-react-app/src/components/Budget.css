@@ -1,0 +1,147 @@
+/* 🌌 Outer Container */
+.budget-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  /* 🌈 Animated gradient background */
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #312e81);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+
+  padding: 20px;
+}
+
+/* 💎 Frosted Glass Card */
+.budget-card {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.12);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  padding: 30px 25px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.budget-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* 🧾 Title */
+.budget-card h2 {
+  margin-bottom: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #bae6fd;
+  text-shadow: 0 0 8px rgba(186, 230, 253, 0.4);
+}
+
+/* 🧩 Form Layout */
+.budget-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 📥 Inputs, Select, Textarea */
+.budget-form input,
+.budget-form select,
+.budget-form textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  font-size: 0.95rem;
+  transition: background 0.3s, color 0.3s;
+  appearance: none; /* removes default dropdown arrow style */
+}
+
+/* ✨ Focus Effect */
+.budget-form input:focus,
+.budget-form select:focus,
+.budget-form textarea:focus {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 5px rgba(59, 130, 246, 0.7);
+}
+
+/* Placeholder & Text Colors */
+.budget-form input::placeholder,
+.budget-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ✍️ Textarea */
+.budget-form textarea {
+  resize: none;
+  height: 90px;
+}
+
+/* 🧮 Select Dropdown Styling */
+.budget-form select {
+  color: #111827; /* visible text color for selected value */
+  background: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Default placeholder option */
+.budget-form select option[value=""][disabled] {
+  color: #6b7280; /* gray for “Select Month” */
+}
+
+/* Dropdown option styling */
+.budget-form select option {
+  color: #111827;
+  background: #ffffff;
+}
+
+/* 💾 Submit Button */
+.budget-form button {
+  background: linear-gradient(90deg, #06b6d4, #3b82f6);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.budget-form button:hover {
+  background: linear-gradient(90deg, #0ea5e9, #2563eb);
+  transform: translateY(-2px);
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
+}
+
+/* ✅ Success & ❌ Error Messages */
+.message {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #22c55e;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+}
+
+.message.error {
+  color: #ef4444;
+}
+
+/* 🌈 Animated gradient background */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}

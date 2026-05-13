@@ -1,0 +1,109 @@
+/* 🌆 Background for Login Page */
+.login-page {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🧊 Glassmorphic Card */
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 40px 50px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  color: white;
+  width: 360px;
+  transition: transform 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+}
+
+.login-card h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* 📝 Input Fields */
+.login-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+}
+
+.login-card input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* 🔘 Login Button */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 10px;
+}
+
+.login-card button:hover {
+  background-color: #388e3c;
+  transform: translateY(-2px);
+}
+
+/* ✅ Message Styles */
+.success {
+  color: #c8f7c5;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.error {
+  color: #ff8a80;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* 🔗 Register Text */
+.register-text {
+  margin-top: 20px;
+  font-size: 15px;
+  color: #f1f1f1;
+}
+
+.register-link {
+  color: #ffd54f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    width: 90%;
+    padding: 25px;
+  }
+}

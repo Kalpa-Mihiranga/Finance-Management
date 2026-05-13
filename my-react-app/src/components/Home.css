@@ -1,0 +1,225 @@
+/* 🌈 Background Container */
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #312e81);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  padding: 20px;
+  position: relative;
+}
+
+/* 🚪 Logout Button — fixed to top-right corner */
+/* 🚪 Logout Button (Red Outlined Style) */
+.logout-btn {
+  position: fixed;
+  top: 20px;
+  right: 25px;
+  width: 200px;
+  height: 60px;
+
+  padding: 14px 38px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ff0000;
+  background: transparent;
+  border: 3px solid #ff0000;
+  border-radius: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+/* Hover Effect */
+.logout-btn:hover {
+  background: #ff0000;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+}
+
+
+
+
+/* 💎 Frosted Glass Card */
+.home-card {
+  width: 450px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 18px;
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  text-align: center;
+  padding: 40px 35px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  transition: 0.4s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* 🏷️ Title */
+.home-card h2 {
+  margin-bottom: 25px;
+  color: #bae6fd;
+  text-shadow: 0 0 10px rgba(186, 230, 253, 0.5);
+  font-weight: 600;
+}
+
+/* 🔘 Button Group Layout */
+.home-btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Section (Add + View pair) */
+.section {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* 🎯 Buttons */
+.action-btn,
+.view-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+/* 🟦 Add Buttons */
+.action-btn {
+  background: linear-gradient(90deg, #06b6d4, #3b82f6);
+  color: #fff;
+}
+
+.action-btn:hover {
+  background: linear-gradient(90deg, #0ea5e9, #2563eb);
+  transform: translateY(-2px);
+}
+
+/* 🟩 View Buttons */
+.view-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: #e0f2fe;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.view-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+/* 🌈 Gradient Animation */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.logout-btn {
+  animation: glowPulse 2s infinite alternate;
+}
+
+@keyframes glowPulse {
+  from {
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+  }
+  to {
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.7);
+  }
+}
+/* 🏦 Headline */
+/* 💼 Elegant Animated Headline */
+/* 💼 Elegant Centered One-Line Headline */
+.home-headline {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap; /* ✅ Prevents line break */
+  font-size: 2.6rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 1.2px;
+
+  /* 🎨 Gradient Text */
+  background: linear-gradient(90deg, #38bdf8, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* 🌟 Glow */
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.6),
+               0 0 20px rgba(168, 85, 247, 0.4),
+               0 0 35px rgba(236, 72, 153, 0.25);
+
+  /* ✨ Animation */
+  animation: glowPulse 4s ease-in-out infinite;
+}
+
+/* ✨ Soft Glow Animation */
+@keyframes glowPulse {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.7),
+                 0 0 25px rgba(168, 85, 247, 0.5),
+                 0 0 40px rgba(236, 72, 153, 0.3);
+    transform: translateX(-50%) scale(1);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(56, 189, 248, 0.9),
+                 0 0 40px rgba(168, 85, 247, 0.7),
+                 0 0 60px rgba(236, 72, 153, 0.5);
+    transform: translateX(-50%) scale(1.03);
+  }
+}
+.home-headline::after {
+  content: "";
+  display: block;
+  width: 180px;
+  height: 3px;
+  margin: 8px auto 0;
+  background: linear-gradient(90deg, #38bdf8, #a855f7, #ec4899);
+  border-radius: 2px;
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.6);
+  animation: underlineGlow 3s ease-in-out infinite;
+}
+
+@keyframes underlineGlow {
+  0%, 100% { opacity: 0.7; transform: scaleX(1); }
+  50% { opacity: 1; transform: scaleX(1.1); }
+}
+
+/* 📏 Equal Size Buttons for Dashboard */
+.home-btn-group .action-btn,
+.home-btn-group .view-btn {
+  min-width: 180px;     /* ensures consistent width */
+  height: 50px;         /* ensures consistent height */
+  font-size: 1rem;      /* keeps text uniform */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  text-decoration: none; /* 🧹 removes underline */
+}

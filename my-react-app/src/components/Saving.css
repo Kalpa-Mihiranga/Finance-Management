@@ -1,0 +1,79 @@
+/* 🌆 Background Container */
+.saving-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  padding: 20px;
+}
+
+/* 🧾 Card Style */
+.saving-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px); /* ✅ Works in Chrome, Safari, Edge */
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  padding: 30px;
+  width: 400px;
+  text-align: center;
+  color: white;
+}
+
+/* 🧍‍♂️ Form Styling */
+.saving-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.saving-form input,
+.saving-form select,
+.saving-form textarea {
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.saving-form textarea {
+  resize: none;
+  height: 70px;
+}
+
+/* 💾 Button Style */
+.saving-form button {
+  background-color: #43a047;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.saving-form button:hover {
+  background-color: #2e7d32;
+}
+
+/* 🧩 Message */
+.message {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.message.error {
+  color: #ff6b6b;
+}
+
+@media (max-width: 480px) {
+  .saving-card {
+    width: 90%;
+    padding: 20px;
+  }
+}
